@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="kartu">
+    <h2 id="judul-kartu">Judul Awal</h2>
+    <p class="deskripsi">Deskripsi awal yang akan diganti</p>
+    <button id="btn-ubah">Ubah Konten</button>
+    </div>
+
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            padding: 20px;
+        }
+
+        .kartu {
+            border: 1px solid #ccc;
+            padding: 20px;
+            border-radius: 5px;
+            max-width: 300px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+
+    <script>
+        const btn = document.getElementById('btn-ubah');
+        const judul = document.querySelector('#judul-kartu');
+        const deskripsi = document.querySelector('.deskripsi');
+
+        btn.addEventListener('click', () => {
+            judul.textContent = 'Judul Sudah Diubah!';
+            deskripsi.textContent = 'Konten ini diganti oleh JavaScript saat tombol diklik.';
+        });
+    </script>
+</body>
+</html>

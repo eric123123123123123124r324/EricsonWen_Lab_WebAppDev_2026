@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="judul">Halo, Dunia!</h1>
+    <p>buka Console untuk melihat pesan tambahan dari JavaScript</p>
+
+    <script>
+        console.log("Skrip JavaScript berhasil dijalankan!");
+        // Mengubah isi elemen <h1> yang sudah ada di html
+        document.getElementById("judul").textContent = "Selamat Datang, Dunia Web!";
+
+        const nama = "Ericson";
+        console.log("Halaman dibuka oleh " + nama);
+        document.getElementById("sapaan").textContent += " - Dibuka oleh " + nama + "!";
+    </script>
+</body>
+</html>

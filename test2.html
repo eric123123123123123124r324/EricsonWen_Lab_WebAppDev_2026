@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let nama = "Ericson";
+        const tahunLahir = 2000;
+        let umur = 2024 - tahunLahir;
+        let sudahLulus = true;
+
+        console.log(nama, umur, sudahLulus);
+        console.log(typeof nama, typeof umur, typeof sudahLulus);
+        console.log(typeof undefined, typeof null);
+        console.log(Array.isArray([1, 2, 3]));
+
+        const harga = 150000;
+        const diskonPersen = 20;
+        const potongan = harga * (diskonPersen/ 100);
+        const hargaAkhir = harga - potongan;
+
+        console.log(`Harga awal: Rp${harga}`);
+        console.log(`Diskon ${diskonPersen}% = Rp${potongan}`);
+        console.log(`Harga akhir: Rp${hargaAkhir}`);
+
+        const status = hargaAkhir < 100000 ? "Murah" : "Standard";
+        console.log("Status harga: ${status}");
+    </script>
+</body>
+</html>

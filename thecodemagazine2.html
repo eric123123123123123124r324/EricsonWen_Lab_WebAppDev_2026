@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>The Code Magazine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    .main-header {
+    align-items: center;
+    background-color: #f7f7f7;
+    display: flex;
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+
+body {
+    border-top: 10px solid #1098ad;
+    color: #444;
+    font-family: sans-serif;
+    /* position: relative; */
+}
+
+article {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+.author-box {
+    align-items: center;
+    display: flex;
+}
+
+img {
+    height: 75px;
+    width: 75px;
+}
+
+img {
+    overflow-clip-margin: content-box;
+    overflow: clip;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+aside {
+    background-color: #f7f7f7;
+    border-top: 5px solid #1098ad;
+    border-bottom: 5px solid #1098ad;
+    /* flex: 0 0 30%; */
+    /* float: right; */
+    padding: 50px 30px;
+    /* width: 30%; */
+}
+
+aside {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+.content-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 0 40px;
+}
+
+article {
+    flex: 1;
+}
+
+aside {
+    flex: 0 0 30%;
+    position: relative;
+    text-align: center;
+}
+
+.top-badge {
+    position: absolute;
+    top: -18px;
+    left: -10px;
+    background-color: #ffd43b;
+    color: #333;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 4px 12px;
+    border-radius: 3px;
+}
+
+.related-title {
+    padding-top: 15px;
+    color: #1098ad;
+    letter-spacing: 1px;
+}
+
+.related-posts {
+    list-style: none;
+}
+
+.related-posts li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    padding: 20px 0;
+}
+
+.related-posts img {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    flex-shrink: 0;
+    object-fit: cover;
+}
+
+.related-link {
+    color: #1098ad;
+    font-weight: bold;
+    text-decoration: none;
+    display: block;
+    line-height: 1.3;
+}
+
+.related-link:hover {
+    text-decoration: underline;
+}
+
+.related-author {
+    font-style: italic;
+    font-size: 14px;
+    margin-top: 4px;
+}
+</style>
+<body>
+    <div class="container">
+    
+        <header class="main-header">
+            <h1 style="color:blue">📘THE CODE MAGAZINE</h1>
+            <nav>
+                <a href="thecodemagazine.html">Blog</a>
+                <a href="thecodemagazine2.html">Challenges</a>
+                <a href="thecodemagazine3.html">Flexbox</a>
+                <a href="thecodemagazine4.html">CSS Grid</a>
+            </nav>
+        </header>
+    </div>
+    <br>
+
+<div class="content-wrapper">
+    <article>
+        <header class="article-header">
+            <h2 style="color:aqua">The Basic Language of the Web: HTML</h2>
+            <div class="author-box">
+                <img class="author-img" src="https://claudionoggueira.github.io/code-magazine/img/laura-jones.jpg" alt="Laura Jones">
+                <p class="author">
+                    Posted by 
+                    <strong>Laura Jones</strong>
+                     on Monday , June 21st 2027
+                </p>
+            </div>
+            <img class ="post-img" alt="HTML on the screen" src="https://claudionoggueira.github.io/code-magazine/img/post-img.jpg" style="width:auto; height:auto">
+        </header>
+        <p>All modern websites and web applications are built using three fundamental technologies: HTML, CSS, and JavaScript.
+            These are languages of the web.
+        </p>
+        <p>
+            In this post, let's focus on HTML. We will learn what HTML is all about, 
+            and why you too should learn it.
+        </p>
+    </article>
+    <aside>
+        <span class="top-badge">TOP</span>
+        <h3 class="related-title">RELATED POSTS</h3>
+        <ul class="related-posts">
+            <li>
+                <img src="https://claudionoggueira.github.io/code-magazine/img/related-1.jpg" alt="Person programming">
+                <div>
+                    <a href="#" class="related-link">How to Learn Web Development</a>
+                    <p class="related-author">By Jonas Schmedtmann</p>
+                </div>
+            </li>
+            <li>
+                <img src="https://claudionoggueira.github.io/code-magazine/img/related-2.jpg" alt="Lightning">
+                <div>
+                    <a href="#" class="related-link">The Unknown Powers of CSS</a>
+                    <p class="related-author">By Jim Dillon</p>
+                </div>
+            </li>
+            <li>
+                <img src="https://claudionoggueira.github.io/code-magazine/img/related-3.jpg" alt="JavaScript code on a screen">
+                <div>
+                    <a href="#" class="related-link">Why JavaScript is Awesome</a>
+                    <p class="related-author">By Matilda</p>
+                </div>
+            </li>
+        </ul>
+    </aside>
+</div>
+</body>
+</html>

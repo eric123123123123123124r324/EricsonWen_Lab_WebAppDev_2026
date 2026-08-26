@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1. Function declaration - bisa dipanggil sebelum dideklarasikan (hoisting)
+        function sapa(nama) {
+            console.log(`Halo, ${nama}!`);
+        }
+
+        // 2. Function expression - disimpan dalam variabel
+        const kalikan = function (a, b) {
+            return a * b;
+        }
+
+        // 3. Arrow function - sintaks ringkas, populer pada kode modern
+        const tambah = (a, b) => a + b;
+
+        console.log(sapa("Ericson")); // Output: Halo, Ericson!
+        console.log(kalikan(5, 3)); // Output: 15
+        console.log(tambah(10, 20)); // Output: 30
+
+    </script>
+</body>
+</html>
